@@ -1,1 +1,1 @@
-Welcome to the EK-Rules wiki!
+Hier findest du alle Regeln und Gesetze die du IC (im Charakter) einhalten solltest
